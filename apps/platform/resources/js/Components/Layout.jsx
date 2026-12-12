@@ -62,6 +62,8 @@ export default function Layout({ children }) {
                     <nav className="site-nav" aria-label="Primary">
                         <Link href="/" className="nav-link">Home</Link>
                         <Link href="/community" className="nav-link">Community</Link>
+                        <Link href="/leadership" className="nav-link">Leadership</Link>
+                        <Link href="/events" className="nav-link">Events</Link>
                         {user ? (
                             <Link href="/account" className="nav-link nav-cta">Account</Link>
                         ) : ssoAvailable ? (
@@ -81,7 +83,7 @@ export default function Layout({ children }) {
                         <span className="brand-mark" aria-hidden="true"><span>U</span><span>A</span></span>
                         <span className="brand-name">UMU AI Community</span>
                     </Link>
-                    <p>An early foundation for the UMU AI Community. Deferred features are marked as not yet available.</p>
+                    <p>The university publishing team runs blog, news, newsletters, and events; this app's events calendar is a placeholder.</p>
                     <a className="back-to-top" href="#main-content">Back to top <span aria-hidden="true">↑</span></a>
                 </div>
             </footer>

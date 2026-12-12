@@ -103,10 +103,10 @@ export default function Home() {
                             </ul>
                         </div>
                         <div className="status-card">
-                            <h3>Planned, not available yet</h3>
+                            <h3>University publishing platform</h3>
                             <ul className="status-list">
-                                <li>Membership and editorial administration.</li>
-                                <li>News, events, and newsletters.</li>
+                                <li>The university publishing team runs the blog, news, newsletters, and events.</li>
+                                <li>This app has a placeholder events calendar; future API integration is planned.</li>
                                 <li>AI features, uploads, and administrative dashboards.</li>
                             </ul>
                         </div>

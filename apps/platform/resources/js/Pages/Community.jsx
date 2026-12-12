@@ -129,6 +129,21 @@ export default function Community() {
                 </div>
             </section>
 
+            <section className="section-pad section-paper" aria-labelledby="publishing-heading">
+                <div className="container">
+                    <p className="eyebrow"><span className="eyebrow-line" aria-hidden="true" />Publishing and events</p>
+                    <h2 id="publishing-heading">University-wide publishing, <em>connected later.</em></h2>
+                    <p className="section-summary">
+                        The university publishing team runs the blog, news, newsletters, and events. This app has a
+                        placeholder events calendar; future API integration is planned.
+                    </p>
+                    <div className="community-links">
+                        <Link className="text-link" href="/leadership">Explore community leadership <span aria-hidden="true">→</span></Link>
+                        <Link className="text-link" href="/events">View the placeholder events calendar <span aria-hidden="true">→</span></Link>
+                    </div>
+                </div>
+            </section>
+
             <section className="section-pad prototype-note" aria-labelledby="community-note-heading">
                 <div className="container prototype-note-inner">
                     <div>
@@ -137,8 +152,9 @@ export default function Community() {
                     </div>
                     <p>
                         Home and community pages are public. Account access is invite-only and managed by an operator.
-                        No registration, newsletter, or membership form is active. Access questions should go to the
-                        person who approved access. <Link className="text-link" href="/">Return to the home page</Link>.
+                        No registration or membership form is active here; newsletters are managed by the university
+                        publishing team. Access questions should go to the person who approved access.{' '}
+                        <Link className="text-link" href="/">Return to the home page</Link>.
                     </p>
                 </div>
             </section>

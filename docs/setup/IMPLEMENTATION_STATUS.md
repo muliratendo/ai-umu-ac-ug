@@ -40,10 +40,12 @@ label pairings reach 4.5:1. Browser acceptance for the refreshed layout remains
 outstanding because no browser automation tool and no running local server were
 available, so visual acceptance is not claimed yet.
 
-Deferred: explicit administrative authorization and Twill enablement (stage 2),
-membership, news/events/newsletter workflows, AI integration, uploads,
-production deployment, DNS, cloud resources, and OAuth registration.  No
-local-password or public-registration routes are exposed.
+The university publishing team runs the blog, news, newsletters, and events.
+This app provides only a placeholder events calendar; future API integration is
+planned. Explicit administrative authorization and Twill enablement (stage 2),
+membership, AI integration, uploads, production deployment, DNS, cloud resources,
+and OAuth registration remain deferred. No local-password or public-registration
+routes are exposed.
 
 Backend tests preserve the Inertia middleware and stub only Vite output, and
 are supported from WSL Ubuntu on the host with MySQL published at

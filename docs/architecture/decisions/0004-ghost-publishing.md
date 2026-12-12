@@ -1,5 +1,7 @@
 # 0004 — Use Ghost for publishing
 
+**Status:** Superseded: publishing moved to the university platform (Dec 2026 pivot)
+
 ## Decision
 
 Use Ghost as the publishing system. Laravel/Inertia continues to own the

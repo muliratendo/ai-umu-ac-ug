@@ -4,11 +4,11 @@
 
 | Gate | Work | Status |
 |---|---|---|
-| 1 | Complete current SSO and CI verification | COMPLETE |
+| 1 | Complete current SSO and CI verification | IN_PROGRESS |
 | 2 | Approve separate administrative grants, grant/revoke authority, publishing and audit policy | AWAITING_APPROVAL |
-| 3 | Test protected reads and writes with Twill disabled | COMPLETE |
-| 4 | Run Ghost locally under /news/ and verify service isolation | BLOCKED |
-| 5 | Verify Ghost editorial, member and test newsletter flows | BLOCKED |
+| 3 | Test protected reads and writes with Twill disabled | BLOCKED |
+| 4 | Run Ghost locally under /news/ and verify service isolation | FORGONE |
+| 5 | Verify Ghost editorial, member and test newsletter flows | FORGONE |
 | 6 | Separately approve and implement leadership content | BLOCKED |
 | 7 | Integrate Manus; then complete browser and accessibility acceptance | BLOCKED |
 | 8 | Verify security safeguards, monitoring and rollback | BLOCKED |
@@ -17,14 +17,14 @@
 
 ## Tasks
 
-- [x] Gate 1: `g1-ci` — COMPLETE; requires positive, negative, regression, decision.
-- [x] Gate 1: `g1-signin` — COMPLETE; requires positive, negative, regression, decision.
-- [x] Gate 1: `g1-revoke` — COMPLETE; requires positive, negative, regression, decision.
-- [x] Gate 1: `g1-disable` — COMPLETE; requires positive, negative, regression, decision.
+- [ ] Gate 1: `g1-ci` — REVALIDATION_REQUIRED; requires positive, negative, regression, decision.
+- [ ] Gate 1: `g1-signin` — REVALIDATION_REQUIRED; requires positive, negative, regression, decision.
+- [ ] Gate 1: `g1-revoke` — REVALIDATION_REQUIRED; requires positive, negative, regression, decision.
+- [ ] Gate 1: `g1-disable` — REVALIDATION_REQUIRED; requires positive, negative, regression, decision.
 - [ ] Gate 2: `g2-policy` — PENDING; requires approval, negative, decision.
-- [x] Gate 3: `g3-authorization` — COMPLETE; requires positive, negative, regression, decision.
-- [ ] Gate 4: `g4-ghost-local` — PENDING; requires positive, negative, regression, decision.
-- [ ] Gate 5: `g5-ghost-editorial` — PENDING; requires positive, negative, regression, decision.
+- [ ] Gate 3: `g3-authorization` — REVALIDATION_REQUIRED; requires positive, negative, regression, decision.
+- [-] Gate 4: `g4-ghost-local` — FORGONE; requires positive, negative, regression, decision.
+- [-] Gate 5: `g5-ghost-editorial` — FORGONE; requires positive, negative, regression, decision.
 - [ ] Gate 6: `g6-approval` — PENDING; requires approval, decision.
 - [ ] Gate 6: `g6-leadership` — PENDING; requires positive, negative, regression, decision.
 - [ ] Gate 7: `g7-designs` — PENDING; requires positive, negative, regression, decision.
@@ -72,3 +72,5 @@
 - 2026-11-24T06:18:39.365812+00:00 — g1-ci: negative/pass; docs/evidence/g1-ci-ghost-6fca1b9-negative.json.
 - 2026-11-24T06:18:40.741737+00:00 — g1-ci: regression/pass; docs/evidence/g1-ci-ghost-6fca1b9-regression.json.
 - 2026-11-24T06:18:42.059384+00:00 — g1-ci: decision/pass; docs/evidence/g1-ci-ghost-6fca1b9-decision.json.
+- 2026-12-12T13:00:39.180877+00:00 — g4-ghost-local: retire/forgone; docs/evidence/g4-ghost-local-forgone.json.
+- 2026-12-12T13:00:39.930363+00:00 — g5-ghost-editorial: retire/forgone; docs/evidence/g5-ghost-editorial-forgone.json.

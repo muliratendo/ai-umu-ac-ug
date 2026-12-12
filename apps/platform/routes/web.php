@@ -11,6 +11,21 @@ Route::get('/', fn () => Inertia::render('Home'))->name('home');
 
 Route::get('/community', fn () => Inertia::render('Community'))->name('community');
 
+Route::get('/leadership', fn () => Inertia::render('Leadership', [
+    'roles' => config('leadership.roles'),
+]))->name('leadership');
+
+Route::get('/leadership/{slug}', function (string $slug) {
+    $role = collect(config('leadership.roles'))->firstWhere('slug', $slug);
+    abort_if($role === null, 404);
+
+    return Inertia::render('LeadershipRole', ['role' => $role]);
+})->name('leadership.role');
+
+Route::get('/events', fn () => Inertia::render('Events', [
+    'source' => config('integrations.events_source'),
+]))->name('events');
+
 Route::get('/auth/google', [GoogleAuthController::class, 'redirect'])->name('auth.google');
 Route::get('/auth/google/callback', [GoogleAuthController::class, 'callback'])->name('auth.google.callback');
 Route::get('/account', AccountController::class)->middleware(EnsureSsoAccess::class)->name('account');
